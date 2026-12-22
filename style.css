@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0fa2cf, #c4b5fd);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #312e81;
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+p {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #6366f1;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3730a3;
+}
+
+.strength-bar {
+    width: 100%;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 10px;
+    margin: 20px 0 12px;
+    overflow: hidden;
+}
+
+#strengthFill {
+    height: 100%;
+    width: 0%;
+    background: #ef4444;
+    transition: width 0.3s;
+}
+
+#strengthText {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #334155;
+}
+
+h3 {
+    color: #334155;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+li {
+    padding: 7px 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+li::before {
+    content: "○ ";
+    margin-right: 5px;
+}
+
+li.valid {
+    color: #16a34a;
+}
+
+li.valid::before {
+    content: "✓ ";
+}
+
+#suggestion {
+    background: #eef2ff;
+    color: #3730a3;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+}
